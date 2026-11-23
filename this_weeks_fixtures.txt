@@ -1,31 +1,29 @@
-Competition           Date        UTC     Event                                
--------------------------------------------------------------------------------
-Internationals        Tue 17 Nov  10:00   Brazil at Singapore                  
-Tennis (ATP)          Tue 17 Nov  10:40   Nitto ATP Finals (17 Nov-22 Nov)     
-Tennis (ATP)          Tue 17 Nov  19:40   Ben Shelton vs Alexander Zverev      
+Competition             Date        UTC     Event                                 
+----------------------------------------------------------------------------------
+UEFA Champions League   Tue 24 Nov  20:00   Real Madrid vs PSV                    
+UEFA Champions League   Tue 24 Nov  20:00   Man City vs Napoli                    
+UEFA Champions League   Tue 24 Nov  20:00   Arsenal vs Dortmund                   
+Brasileirão Série A     Tue 24 Nov  21:00   Chapecoense vs Palmeiras              
 
-Tennis (ATP)          Wed 18 Nov  13:00   Daniil Medvedev vs Carlos Alcaraz    
-Copa del Rey          Wed 18 Nov  19:30   Barakaldo at Reus FC Reddis          
-Brasileirão Série A   Wed 18 Nov  23:30   Cruzeiro vs Palmeiras                
-Brasileirão Série A   Wed 18 Nov  23:30   Flamengo vs Paranaense               
+UEFA Champions League   Wed 25 Nov  20:00   PSG vs Roma                           
+UEFA Champions League   Wed 25 Nov  20:00   Club Brugge vs Liverpool              
+UEFA Champions League   Wed 25 Nov  20:00   Sporting CP vs Man United             
 
-Tennis (ATP)          Thu 19 Nov  05:00   Arthur Fils vs Alexander Zverev      
-Tennis (ATP)          Thu 19 Nov  05:00   Flavio Cobolli vs Carlos Alcaraz     
+Formula 1               Fri 27 Nov  13:30   Qatar Airways Qatar Grand Prix - FP1  
+Formula 1               Fri 27 Nov  17:00   Qatar Airways Qatar Grand Prix - FP2  
+Premier League          Fri 27 Nov  20:00   Nottingham vs Chelsea                 
 
-Formula 1             Fri 20 Nov  00:30   Heineken Las Vegas Grand Prix - FP1  
-Formula 1             Fri 20 Nov  04:00   Heineken Las Vegas Grand Prix - FP2  
-Bundesliga            Fri 20 Nov  19:30   Bayern vs 1. FC Köln                 
+Copa Libertadores       Sat 28 Nov  00:00   TBC vs TBC                            
+Bundesliga              Sat 28 Nov  14:30   HSV vs Bayern                         
+Formula 1               Sat 28 Nov  14:30   Qatar Airways Qatar Grand Prix - FP3  
+Premier League          Sat 28 Nov  15:00   Man United vs Brentford               
+Formula 1               Sat 28 Nov  18:00   Qatar Airways Qatar Grand Prix - Qual 
+Ligue 1                 Sat 28 Nov  19:45   PSG vs Lorient                        
+La Liga                 Sat 28 Nov  20:00   Real Madrid vs Alavés                 
+Copa Libertadores       Sat 28 Nov  20:00   Palmeiras vs Estudiantes LP           
 
-Formula 1             Sat 21 Nov  00:30   Heineken Las Vegas Grand Prix - FP3  
-Formula 1             Sat 21 Nov  04:00   Heineken Las Vegas Grand Prix - Qual 
-Premier League        Sat 21 Nov  12:30   Man City vs Fulham                   
-Premier League        Sat 21 Nov  15:00   Chelsea vs Leeds United              
-Ligue 1               Sat 21 Nov  16:15   Nice vs PSG                          
-Premier League        Sat 21 Nov  17:30   Newcastle vs Arsenal                 
-Brasileirão Série A   Sat 21 Nov  19:30   Palmeiras vs Flamengo                
-Ligue 1               Sat 21 Nov  19:45   Monaco vs Auxerre                    
-La Liga               Sat 21 Nov  20:00   Real Madrid vs Celta                 
-Copa Sudamericana     Sat 21 Nov  22:30   Boca Juniors at Atlético-MG          
-
-Formula 1             Sun 22 Nov  04:00   Heineken Las Vegas Grand Prix - Race 
-Premier League        Sun 22 Nov  16:30   Liverpool vs Man United              
+Premier League          Sun 29 Nov  12:00   Everton vs Liverpool                  
+Formula 1               Sun 29 Nov  16:00   Qatar Airways Qatar Grand Prix - Race 
+Premier League          Sun 29 Nov  16:30   Arsenal vs Man City                   
+Brasileirão Série A     Sun 29 Nov  19:00   Coritiba vs Flamengo                  
+Ligue 1                 Sun 29 Nov  19:45   Olympique Lyon vs Monaco              
