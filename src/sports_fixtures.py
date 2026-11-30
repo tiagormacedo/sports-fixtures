@@ -48,10 +48,10 @@ ESPN_ATHLETE_KEYS = ("name", "displayName", "shortName")
 TASKS = [
     ("fd", "BSA", "Brasileirão Série A", {"FLA", "PAL"}),
     ("fd", "BL1", "Bundesliga", {"FCB"}),
-    ("fd", "PD", "La Liga", {"BAR", "RMA"}),
+    ("fd", "PD", "La Liga", {"Barcelona", "RMA"}),
     ("fd", "FL1", "Ligue 1", {"ASM", "PSG"}),
     ("fd", "PL", "Premier League", {"ARS", "CHE", "LIV", "MCI", "MUN"}),
-    ("fd", "CL", "UEFA Champions League", {"ARS", "ASM", "BAR", "CHE", "LIV", "MCI", "MUN", "PSG", "RMA"}),
+    ("fd", "CL", "UEFA Champions League", {"ARS", "Barcelona", "CHE", "LIV", "MCI", "MUN", "PSG", "RMA"}),
     ("fd", "CLI", "Copa Libertadores", None),
     ("espn", "bra.copa_do_brazil", "Copa do Brasil", None),
     ("espn", "ger.dfb_pokal", "DFB Pokal", {"FC Bayern München"}),
@@ -64,7 +64,7 @@ TASKS = [
     ("espn", "fifa.friendly", "Internationals", {"Brazil"}),
     ("f1", None, "Formula 1", None),
     ("tennis", "atp", "Tennis (ATP)", None),
-    ("tennis", "atp", "Tennis (ATP)", {"Carlos Alcaraz", "Jannik Sinner", "Alexander Zverev"}),
+    ("tennis", "atp", "Tennis (ATP)", {"Carlos Alcaraz", "Joao Fonseca", "Jannik Sinner", "Alexander Zverev"}),
 ]
 
 
