@@ -1,29 +1,28 @@
-Competition             Date        UTC     Event                                 
-----------------------------------------------------------------------------------
-UEFA Champions League   Tue 24 Nov  20:00   Real Madrid vs PSV                    
-UEFA Champions League   Tue 24 Nov  20:00   Man City vs Napoli                    
-UEFA Champions League   Tue 24 Nov  20:00   Arsenal vs Dortmund                   
-Brasileirão Série A     Tue 24 Nov  21:00   Chapecoense vs Palmeiras              
+Competition           Date        UTC     Event                                      
+-------------------------------------------------------------------------------------
+La Liga               Wed 02 Dec  18:00   Real Sociedad vs Real Madrid               
+Premier League        Wed 02 Dec  19:30   Liverpool vs Sunderland                    
+Premier League        Wed 02 Dec  19:30   Chelsea vs Crystal Palace                  
+Premier League        Wed 02 Dec  19:30   Man City vs Leeds United                   
+Premier League        Wed 02 Dec  20:15   Brentford vs Arsenal                       
+Premier League        Wed 02 Dec  20:15   Newcastle vs Man United                    
 
-UEFA Champions League   Wed 25 Nov  20:00   PSG vs Roma                           
-UEFA Champions League   Wed 25 Nov  20:00   Club Brugge vs Liverpool              
-UEFA Champions League   Wed 25 Nov  20:00   Sporting CP vs Man United             
+Brasileirão Série A   Thu 03 Dec  00:30   Flamengo vs Chapecoense                    
+Brasileirão Série A   Thu 03 Dec  00:30   Palmeiras vs Coritiba                      
 
-Formula 1               Fri 27 Nov  13:30   Qatar Airways Qatar Grand Prix - FP1  
-Formula 1               Fri 27 Nov  17:00   Qatar Airways Qatar Grand Prix - FP2  
-Premier League          Fri 27 Nov  20:00   Nottingham vs Chelsea                 
+Formula 1             Fri 04 Dec  09:30   Etihad Airways Abu Dhabi Grand Prix - FP1  
+Formula 1             Fri 04 Dec  13:00   Etihad Airways Abu Dhabi Grand Prix - FP2  
+Bundesliga            Fri 04 Dec  19:30   Bayern vs SC Paderborn                     
+Ligue 1               Fri 04 Dec  19:45   Toulouse vs PSG                            
 
-Copa Libertadores       Sat 28 Nov  00:00   TBC vs TBC                            
-Bundesliga              Sat 28 Nov  14:30   HSV vs Bayern                         
-Formula 1               Sat 28 Nov  14:30   Qatar Airways Qatar Grand Prix - FP3  
-Premier League          Sat 28 Nov  15:00   Man United vs Brentford               
-Formula 1               Sat 28 Nov  18:00   Qatar Airways Qatar Grand Prix - Qual 
-Ligue 1                 Sat 28 Nov  19:45   PSG vs Lorient                        
-La Liga                 Sat 28 Nov  20:00   Real Madrid vs Alavés                 
-Copa Libertadores       Sat 28 Nov  20:00   Palmeiras vs Estudiantes LP           
+Formula 1             Sat 05 Dec  10:30   Etihad Airways Abu Dhabi Grand Prix - FP3  
+Premier League        Sat 05 Dec  12:30   Chelsea vs Liverpool                       
+Formula 1             Sat 05 Dec  14:00   Etihad Airways Abu Dhabi Grand Prix - Qual 
+Premier League        Sat 05 Dec  15:00   Man United vs Coventry City                
+Ligue 1               Sat 05 Dec  19:45   Monaco vs Angers SCO                       
+Premier League        Sat 05 Dec  20:00   Brentford vs Man City                      
 
-Premier League          Sun 29 Nov  12:00   Everton vs Liverpool                  
-Formula 1               Sun 29 Nov  16:00   Qatar Airways Qatar Grand Prix - Race 
-Premier League          Sun 29 Nov  16:30   Arsenal vs Man City                   
-Brasileirão Série A     Sun 29 Nov  19:00   Coritiba vs Flamengo                  
-Ligue 1                 Sun 29 Nov  19:45   Olympique Lyon vs Monaco              
+Formula 1             Sun 06 Dec  13:00   Etihad Airways Abu Dhabi Grand Prix - Race 
+La Liga               Sun 06 Dec  15:15   Athletic vs Real Madrid                    
+Premier League        Sun 06 Dec  16:30   Tottenham vs Arsenal                       
+Copa do Brasil        Sun 06 Dec  19:00   Palmeiras at Grêmio                        
