@@ -1,19 +1,19 @@
 [build-system]
-requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+requires = ["setuptools>=77"]
 
 [project]
-name = "sports-fixtures"
-version = "1.0.1"
-description = "CLI table of upcoming sports fixtures using football-data.org's and ESPN's APIs."
-readme = "README.md"
-requires-python = ">=3.11"
-license = "MIT"
 authors = [{ name = "Tiago Macedo" }]
 dependencies = [
   "requests>=2.31",
   "urllib3>=2.0",
 ]
+description = "CLI table of upcoming sports fixtures using football-data.org's and ESPN's APIs."
+name = "sports-fixtures"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+version = "1.0.2"
 
 [project.urls]
 Homepage = "https://github.com/tiagormacedo/sports-fixtures"
@@ -33,10 +33,10 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
 addopts = "-ra --strict-markers --strict-config"
 markers = ["network: hits the real ESPN / football-data.org APIs; deselected in CI"]
+testpaths = ["tests"]
 
 [tool.coverage.run]
-source = ["src"]
 branch = true
+source = ["src"]
