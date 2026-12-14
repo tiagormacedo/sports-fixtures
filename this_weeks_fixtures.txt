@@ -1,18 +1,14 @@
-Competition             Date        UTC     Event                        
--------------------------------------------------------------------------
-UEFA Champions League   Tue 08 Dec  20:00   Barça vs Man City            
-UEFA Champions League   Tue 08 Dec  20:00   Aston Villa vs PSG           
-UEFA Champions League   Tue 08 Dec  20:00   Man United vs RB Leipzig     
+Competition       Date        UTC     Event                                       
+----------------------------------------------------------------------------------
+Carabao Cup       Wed 16 Dec  20:00   AFC Bournemouth at Liverpool                
 
-UEFA Champions League   Wed 09 Dec  20:00   Arsenal vs Real Madrid       
-UEFA Champions League   Wed 09 Dec  20:00   Liverpool vs Porto           
+Copa del Rey      Thu 17 Dec  20:00   Real Madrid at Real Ávila                   
 
-Premier League          Sat 12 Dec  15:00   Liverpool vs Leeds United    
-Ligue 1                 Sat 12 Dec  16:15   PSG vs Paris FC              
-Premier League          Sat 12 Dec  17:30   Man City vs Chelsea          
+Bundesliga        Fri 18 Dec  19:30   Bayern vs Bremen                            
 
-Premier League          Sun 13 Dec  14:00   Arsenal vs Bournemouth       
-Ligue 1                 Sun 13 Dec  16:15   Stade Rennais vs Monaco      
-Bundesliga              Sun 13 Dec  16:30   Hoffenheim vs Bayern         
-Premier League          Sun 13 Dec  19:00   Crystal Palace vs Man United 
-La Liga                 Sun 13 Dec  20:00   Real Madrid vs Osasuna       
+Premier League    Sat 19 Dec  15:00   Man City vs Hull City                       
+Premier League    Sat 19 Dec  17:30   Liverpool vs Tottenham                      
+Coupe de France   Sat 19 Dec  20:00   Paris Saint-Germain at Saint-Pierre Milizac 
+
+Premier League    Sun 20 Dec  16:30   Arsenal vs Man United                       
+La Liga           Sun 20 Dec  20:00   Deportivo vs Real Madrid                    
